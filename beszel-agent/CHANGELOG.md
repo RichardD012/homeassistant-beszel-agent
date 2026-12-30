@@ -1,3 +1,9 @@
+## [0.22.0] - 2026-12-30
+
+### Updated
+
+- Updated Beszel Agent to v0.22.0
+
 ## [0.21.2] - 2026-11-13
 
 ### Updated
